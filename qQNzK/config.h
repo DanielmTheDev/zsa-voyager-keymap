@@ -6,7 +6,7 @@
 #define PERMISSIVE_HOLD
 
 #define USB_SUSPEND_WAKEUP_DELAY 0
-#define SERIAL_NUMBER "qQNzK/bvjNgQ"
+#define SERIAL_NUMBER "qQNzK/0WBmB3"
 #define LAYER_STATE_8BIT
 #define COMBO_COUNT 3
 
